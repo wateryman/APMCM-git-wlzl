@@ -1,3 +1,6 @@
 print("Hello, world!")
 print("nihao")
 print("nih")
+print("Hello, world!")
+print("nihao")
+print("nih")
